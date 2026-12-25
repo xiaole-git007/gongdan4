@@ -1,3 +1,4 @@
+from typing import Optional
 from .pipeline import *
 from fastapi import FastAPI, HTTPException, Request, Response, UploadFile, Form
 from fastapi.responses import JSONResponse, PlainTextResponse
@@ -129,7 +130,7 @@ def submit(
     value: float = Form(...),
     lo: float = Form(...),
     hi: float = Form(...),
-    gauge: UploadFile | None = None,
+    gauge: Optional[UploadFile] = None,
 ):
     p = one("select * from products where code=:c", c=product)
     if not (0 < value < 1e6 and 0 <= lo < hi < 1e6):

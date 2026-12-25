@@ -102,13 +102,13 @@ def predict(x):
                 model=model,
                 stream=False,
                 think=False,
-                format=schema,
-                options=dict(temperature=0, num_ctx=2048, num_predict=128),
+                options=dict(temperature=0.25, num_ctx=4096, num_predict=1600, seed=34),
                 messages=[
                     dict(
                         role="user",
                         images=[x["image"]],
-                        content="观察工业零件原图，只填 appearance 描述可见外观，不能推断根因。不确定填无法确认。",
+                        content="观察工业零件原图，只填 appearance 描述可见外观，不能推断根因。不确定填无法确认。仅返回一个 JSON 对象，字段和选项严格遵守以下结构。"
+                        + json.dumps(schema, ensure_ascii=False),
                     )
                 ],
             ),
@@ -116,7 +116,8 @@ def predict(x):
         .raise_for_status()
         .json()
     )
-    obs = json.loads(r["message"]["content"])["appearance"]
+    raw = r["message"]["content"]
+    obs = json.loads(raw[raw.index("{") : raw.rindex("}") + 1])["appearance"]
     if obs not in schema["properties"]["appearance"]["enum"]:
         raise ValueError("描述不符合约束")
     notes = [

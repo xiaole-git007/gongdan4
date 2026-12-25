@@ -1,0 +1,111 @@
+name: industrial-quality
+x-model: &model
+  image: iq-model:${RELEASE:-v1}
+  build: {context: .., dockerfile: deploy/Dockerfile, target: model}
+  volumes: ["../models:/app/models:ro"]
+  command: ["uvicorn","services.server:app","--host","0.0.0.0","--port","8000"]
+  restart: unless-stopped
+  healthcheck: &probe
+    test: ["CMD","python","-c","import urllib.request,json;assert json.load(urllib.request.urlopen('http://localhost:8000/health',timeout=6))['ready']"]
+    interval: 15s
+    timeout: 10s
+    retries: 8
+    start_period: 60s
+services:
+  frontend:
+    image: iq-web:${RELEASE:-v1}
+    build: {context: .., dockerfile: deploy/Dockerfile, target: frontend}
+    ports: ["${BIND:-127.0.0.1}:8400:80"]
+    depends_on: {backend: {condition: service_healthy}}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD","wget","-qO-","http://127.0.0.1/health"]
+      interval: 15s
+  backend:
+    image: iq-api:${RELEASE:-v1}
+    build: {context: .., dockerfile: deploy/Dockerfile, target: api}
+    restart: unless-stopped
+    healthcheck: *probe
+    gpus: all
+    environment:
+      NVIDIA_DRIVER_CAPABILITIES: utility
+      DATABASE_URL: postgresql+psycopg://inspection:${DB_PASSWORD:?missing}@postgres/inspection
+      MINIO: minio:9000
+      MINIO_ROOT_USER: iqstorage
+      MINIO_ROOT_PASSWORD: ${STORE_PASSWORD:?missing}
+      REDIS: redis://redis:6379/0
+      QC_PASSWORD: ${QC_PASSWORD:?missing}
+      HTTPS: ${HTTPS:-0}
+      VISUAL_URL: http://visual:8000
+      AUDIO_URL: http://audio:8000
+      FUSION_URL: http://fusion:8000
+      DIAGNOSIS_URL: http://agent:8000
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      minio: {condition: service_started}
+      visual: {condition: service_healthy}
+      audio: {condition: service_healthy}
+      fusion: {condition: service_healthy}
+      agent: {condition: service_healthy}
+  visual:
+    <<: *model
+    gpus: all
+    environment: {ROLE: visual-service, YOLO_CONFIG_DIR: /tmp/yolo}
+  audio:
+    <<: *model
+    environment: {ROLE: audio-service}
+  fusion:
+    <<: *model
+    environment: {ROLE: fusion-service}
+  agent:
+    <<: *model
+    environment: {ROLE: diagnosis-agent, OLLAMA: "http://ollama:11434", QDRANT: "http://qdrant:6333"}
+    depends_on: [qdrant,ollama]
+  postgres:
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: inspection, POSTGRES_PASSWORD: "${DB_PASSWORD:?missing}", POSTGRES_DB: inspection}
+    volumes: ["pg:/var/lib/postgresql/data","../database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro"]
+    restart: unless-stopped
+    healthcheck: {test: ["CMD","pg_isready","-U","inspection"], interval: 10s}
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes: ["cache:/data"]
+    healthcheck: {test: ["CMD","redis-cli","ping"], interval: 10s}
+  minio:
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z
+    command: server /data
+    environment: {MINIO_ROOT_USER: iqstorage, MINIO_ROOT_PASSWORD: "${STORE_PASSWORD:?missing}"}
+    volumes: ["objects:/data"]
+    restart: unless-stopped
+  qdrant:
+    image: qdrant/qdrant:v1.13.6
+    restart: unless-stopped
+    volumes: ["vectors:/qdrant/storage"]
+  ollama:
+    image: ollama/ollama:latest
+    gpus: all
+    environment: {OLLAMA_NUM_PARALLEL: "1"}
+    volumes: ["llm:/root/.ollama"]
+    restart: unless-stopped
+  prometheus:
+    image: prom/prometheus:v3.3.1
+    volumes: ["../monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro","metrics:/prometheus"]
+    restart: unless-stopped
+  grafana:
+    image: grafana/grafana:11.6.0
+    environment: {GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:?missing}"}
+    ports: ["127.0.0.1:8409:3000"]
+    volumes: ["grafana:/var/lib/grafana","../monitoring/provisioning:/etc/grafana/provisioning:ro","../monitoring/grafana-dashboards:/dashboards:ro"]
+    restart: unless-stopped
+volumes:
+  pg: {}
+  cache: {}
+  objects: {}
+  vectors: {}
+  llm: {}
+  grafana: {}
+  metrics: {}
+

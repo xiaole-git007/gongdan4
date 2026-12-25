@@ -1,0 +1,7 @@
+runtime
+.git
+models
+docs
+deploy/.env
+**/__pycache__
+

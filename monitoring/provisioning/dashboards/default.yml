@@ -1,0 +1,5 @@
+apiVersion: 1
+providers:
+  - name: inspection
+    type: file
+    options: {path: /dashboards}

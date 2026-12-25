@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>工业质检 · 质量控制中心</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong
+      ><svg
+        width="32"
+        height="32"
+        viewBox="0 0 32 32"
+        fill="none"
+        stroke="#61e3c3"
+        stroke-width="2.5"
+      >
+        <path
+          d="M12 4H4V12M20 4H28V12M4 20V28H12M28 20V28H20M8 16L14 22L24 10"
+        /></svg
+      >工业质检</strong
+    >
+    <nav>
+      <button class="active">检测工作台</button><button>产品档案</button
+      ><button>运行监控</button>
+    </nav>
+    <span id="live">正在连接</span><button id="exit">退出</button>
+  </header>
+  <main hidden>
+    <section id="desk">
+      <div class="row top">
+        <div>
+          <small>工单 04　 /　教学验证环境</small>
+          <h1>多模态检测工作台</h1>
+        </div>
+        <div class="row">
+          <button class="white add">＋ 产品建档</button
+          ><button class="primary new">＋ 新建检测</button>
+        </div>
+      </div>
+      <div class="layout">
+        <aside class="card">
+          <div class="row">
+            <h3>检测任务</h3>
+            <small id="total"></small>
+          </div>
+          <input id="search" placeholder="搜索任务、产品或批次" />
+          <div class="tabs" id="filters">
+            <button class="chosen">全部</button><button>待复核</button
+            ><button>失败</button>
+          </div>
+          <div id="queue"></div>
+          <div id="gpu"></div>
+        </aside>
+        <article id="detail"></article>
+        <div id="rail"></div>
+      </div>
+    </section>
+    <section id="products" hidden>
+      <div class="row top">
+        <h1>产品档案</h1>
+        <button class="primary add">＋ 产品建档</button>
+      </div>
+      <div id="catalog" class="cards"></div>
+    </section>
+    <section id="monitor" hidden>
+      <div class="row top">
+        <h1>运行监控</h1>
+        <button id="poll" class="white">刷新状态</button>
+      </div>
+      <div id="systems"></div>
+    </section>
+  </main>
+  <dialog id="login">
+    <form id="auth">
+      <small>工单 04　/　质量控制中心</small>
+      <h2>登录检测工作台</h2>
+      <label>账号<input name="account" value="inspector" required /></label
+      ><label id="secret">口令<input type="password" name="secret" /></label>
+      <p id="tip"></p>
+      <button class="primary">进入系统 →</button>
+    </form>
+  </dialog>
+  <dialog id="product">
+    <form id="create">
+      <div class="row">
+        <h2>产品建档</h2>
+        <button type="button" class="close">关闭 ×</button>
+      </div>
+      <label
+        >产品编号<input
+          name="code"
+          required
+          maxlength="48"
+          pattern="[a-zA-Z0-9_\-]+" /></label
+      ><label>产品名称<input name="name" required maxlength="80" /></label
+      ><label>批次<input name="batch" required maxlength="60" /></label
+      ><label
+        >视觉工位<select name="kind">
+          <option value="cast">铸件外观</option>
+          <option value="pcb">PCB 缺陷</option>
+        </select></label
+      ><button class="primary">保存档案</button>
+    </form>
+  </dialog>
+  <dialog id="job">
+    <form id="submit">
+      <div class="row">
+        <h2>新建检测</h2>
+        <button type="button" class="close">关闭 ×</button>
+      </div>
+      <label
+        >选择产品<select name="product" id="choice" required></select></label
+      ><button class="soft" type="button" id="demo">载入匹配的教学样本</button
+      ><label
+        >工件图像 · JPG / PNG<input
+          type="file"
+          name="image"
+          accept="image/jpeg,image/png"
+          required /></label
+      ><label
+        >水泵音频 · PCM WAV<input
+          type="file"
+          name="audio"
+          accept=".wav"
+          required
+      /></label>
+      <div class="fields">
+        <label
+          >读数 mm<input
+            type="number"
+            step="any"
+            name="value"
+            required /></label
+        ><label
+          >公差下限<input type="number" step="any" name="lo" required /></label
+        ><label
+          >公差上限<input type="number" step="any" name="hi" required
+        /></label>
+      </div>
+      <details>
+        <summary>03-1 独立标定卡测量</summary>
+        <p>
+          选用后覆盖上方录入值。仅适用预标定相机与固定区域，示例区间 85.5–85.7
+          mm。
+        </p>
+        <button type="button" class="soft" id="calib">载入测量示例</button
+        ><input name="gauge" type="file" accept="image/*" />
+      </details>
+      <p>仅供教学配对，不能用于自动放行。</p>
+      <button class="primary">提交检测 →</button>
+    </form>
+  </dialog>
+  <dialog id="review">
+    <form id="save">
+      <div class="row">
+        <h2>人工复核</h2>
+        <button type="button" class="close">关闭 ×</button>
+      </div>
+      <p id="rid"></p>
+      <label>复核人<input name="reviewer" required maxlength="60" /></label
+      ><label
+        >处置<select name="action">
+          <option>复测</option>
+          <option>维持拦截</option>
+          <option>进一步核验</option>
+          <option>教学判定一致</option>
+        </select></label
+      ><label
+        >复核依据<textarea
+          name="opinion"
+          required
+          minlength="3"
+          maxlength="900"
+          rows="4"
+        ></textarea></label
+      ><button class="primary">追加记录</button>
+    </form>
+  </dialog>
+  <dialog id="large">
+    <div class="row">
+      <h2>检测证据</h2>
+      <button class="close">关闭 ×</button>
+    </div>
+    <img id="zoom" />
+  </dialog>
+  <script src="/app.js"></script>
+</html>
