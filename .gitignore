@@ -1,0 +1,9 @@
+runtime/
+__pycache__/
+.env
+*.log
+*.pth
+*.pt
+.pytest_cache/
+*.sqlite*
+
