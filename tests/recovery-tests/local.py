@@ -35,7 +35,15 @@ with TestClient(app) as c:
         with zipfile.ZipFile(
             io.BytesIO(
                 subprocess.check_output(
-                    ["git", "archive", rev, "backend", "frontend", "database"]
+                    [
+                        "git",
+                        "archive",
+                        "--format=zip",
+                        rev,
+                        "backend",
+                        "frontend",
+                        "database",
+                    ]
                 )
             )
         ) as z:

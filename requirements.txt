@@ -1,0 +1,8 @@
+-r deploy/api.txt
+torch==2.3.0
+torchvision==0.18.0
+onnxruntime==1.19.2
+numpy==1.26.4
+scipy==1.13.1
+opencv-python==4.11.0.86
+ultralytics==8.4.121
