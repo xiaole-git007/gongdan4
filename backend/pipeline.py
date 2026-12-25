@@ -111,6 +111,12 @@ def process(uid):
         data["trace"].append(dict(node=k, ms=obj["ms"], time=now()))
 
     try:
+        if data.get("error"):
+            data.setdefault("attempts", []).append(
+                {"error": data["error"], "trace": data["trace"]}
+            )
+        for k in ("visual", "audio", "fusion", "agent"):
+            data.pop(k, None)
         data["trace"] = []
         data.pop("error", None)
         save("检测中")

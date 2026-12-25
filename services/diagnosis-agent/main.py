@@ -127,6 +127,11 @@ def predict(x):
         notes.append("隔离样件并复查检测区域")
     if a["reasons"] or a["status"] == "异常" or f["reasons"]:
         notes.append("同转速、负载下复听并复测")
+    selected = next((z for z in refs if z["id"] == "F-36"), None)
+    if not selected:
+        notes.append("未检索到融合判定条款，须另核原始规则")
+    else:
+        notes.append("融合规则依据 [" + selected["id"] + "] " + selected["section"])
     return dict(
         version=model,
         embedding=embedding,

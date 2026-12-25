@@ -122,7 +122,11 @@ $("demo").onclick = async () => {
   f.lo.value = 19.9;
   f.hi.value = 20.1;
 };
-$("calib").onclick = () => sample("gauge", "gauge.jpg");
+$("calib").onclick = () => {
+  for (let k of ["value", "lo", "hi"])
+    $("submit").elements[k].value = { value: 85.6, lo: 85.5, hi: 85.7 }[k];
+  return sample("gauge", "gauge.jpg");
+};
 bind("submit", async (f) => {
   if (!f.get("gauge").size) f.delete("gauge");
   let t = await api("tasks", f);
