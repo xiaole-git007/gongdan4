@@ -3,6 +3,8 @@ def predict(x):
     if any(k["inspection_id"] != x["inspection_id"] for k in (v, a)):
         raise ValueError("跨任务结果")
     reasons = []
+    if m.get("manual_review"):
+        reasons.append("标定误差可能影响公差判定，需复测")
     bad = v["status"] == "NG"
     abnormal = a["status"] == "异常"
     if bad != abnormal:
@@ -25,5 +27,5 @@ def predict(x):
         rule=rule,
         reasons=reasons,
         review_required=True,
-        version="03-3 rule-1.0 / 教学配对",
+        version="03-3 rule-1.1 / 教学配对",
     )

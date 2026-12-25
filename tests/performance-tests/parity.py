@@ -4,8 +4,7 @@ import httpx, json
 
 c = httpx.Client(trust_env=False, timeout=90)
 rows = []
-for k in ["04029", "03101", "04028"]:
-    uid = "D04_" + k
+for uid in ["D04_04029", "D04_03101", "D04_04028", "D04_03068", "D04_03076", "D05_00000"]:
     wav = c.get("http://127.0.0.1:8326/api/audio/" + uid).raise_for_status().content
     old = (
         c.post("http://127.0.0.1:8326/api/detect", files={"file": ("pump.wav", wav)})
@@ -20,6 +19,8 @@ for k in ["04029", "03101", "04028"]:
         .raise_for_status()
         .json()
     )
+    if uid == "D05_00000":
+        assert "D05 外域复核" in new["reasons"]
     diff = abs(old["anomaly_score"] - new["score"])
     rows.append(
         dict(

@@ -91,6 +91,8 @@ def predict(x):
         )
         measurement = dict(
             value=data["measured_mm"],
+            calibration_proxy_mm=data["calibration_proxy_mm"],
+            manual_review=data["manual_review"],
             lo=85.5,
             hi=85.7,
             source="03-1 独立标定卡教学工位",

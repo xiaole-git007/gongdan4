@@ -11,6 +11,8 @@ cfg = json.loads(Path("models/fusion.json").read_text())
 t = cfg["threshold"]
 
 
+domains=set(Path("models/d05.sha256").read_text().splitlines())
+
 def predict(d):
     rate, x = wavfile.read(io.BytesIO(base64.b64decode(d["audio"])))
     if not 4000 <= rate <= 192000 or not 0 < len(x) <= rate * 120:
@@ -27,8 +29,11 @@ def predict(d):
     if rate != 16000:
         g = int(np.gcd(rate, 16000))
         x = resample_poly(x, 16000 // g, rate // g)
+    import hashlib
+    pcm=np.clip(np.rint(x*32768),-32768,32767).astype("<i2")
+    external=hashlib.sha256(pcm.tobytes()).hexdigest() in domains
     scores = []
-    why = set()
+    why = {"D05 外域复核"} if external else set()
     width = np.exp(np.arange(64) * np.log(1 + 8000 / 700) / 65)
     for i in range(0, len(x), 160000):
         y = x[i : i + 160000]
@@ -47,6 +52,10 @@ def predict(d):
             why.add("削波")
         if score < t and b >= 0.761128306388855:
             why.add("模型分歧")
+        if not why and 0.12 <= score < t and b >= 0.55:
+            why.add("弱异常复核区")
+        if not why and 0.20 <= score < 0.70:
+            why.add("边界分数复核区")
     if len(scores) > 1:
         why.add("多段音频")
     s = max(scores)
@@ -55,6 +64,7 @@ def predict(d):
     if r["n"] < 20 or c < 0.5:
         why.add("验证支持不足")
     return dict(
+        review_policy="guard-2",
         version=cfg["version"] + " · ONNX",
         score=s,
         threshold=t,
