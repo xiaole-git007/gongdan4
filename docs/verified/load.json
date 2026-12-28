@@ -1,0 +1,1435 @@
+{
+  "visual": {
+    "count": 10,
+    "errors": 0,
+    "seconds": 0.8261776,
+    "rps": 12.103935037696496,
+    "p95_ms": 820.93,
+    "rows": [
+      [
+        165.0,
+        "PERF-0",
+        0.9991130534772502
+      ],
+      [
+        435.59,
+        "PERF-1",
+        0.9991130534772502
+      ],
+      [
+        642.29,
+        "PERF-2",
+        0.9991130534772502
+      ],
+      [
+        83.52,
+        "PERF-3",
+        0.9991130534772502
+      ],
+      [
+        721.46,
+        "PERF-4",
+        0.9991130534772502
+      ],
+      [
+        344.0,
+        "PERF-5",
+        0.9991130534772502
+      ],
+      [
+        251.91,
+        "PERF-6",
+        0.9991130534772502
+      ],
+      [
+        542.38,
+        "PERF-7",
+        0.9991130534772502
+      ],
+      [
+        820.93,
+        "PERF-8",
+        0.9991130534772502
+      ],
+      [
+        57.35,
+        "PERF-9",
+        0.9991130534772502
+      ]
+    ]
+  },
+  "audio": {
+    "count": 10,
+    "errors": 0,
+    "seconds": 0.21567650000000005,
+    "rps": 46.36573757456189,
+    "p95_ms": 211.79,
+    "rows": [
+      [
+        155.94,
+        "PERF-0",
+        0.11452338099479675
+      ],
+      [
+        171.41,
+        "PERF-1",
+        0.11452338099479675
+      ],
+      [
+        187.84,
+        "PERF-2",
+        0.11452338099479675
+      ],
+      [
+        103.15,
+        "PERF-3",
+        0.11452338099479675
+      ],
+      [
+        115.39,
+        "PERF-4",
+        0.11452338099479675
+      ],
+      [
+        142.55,
+        "PERF-5",
+        0.11452338099479675
+      ],
+      [
+        202.16,
+        "PERF-6",
+        0.11452338099479675
+      ],
+      [
+        126.32,
+        "PERF-7",
+        0.11452338099479675
+      ],
+      [
+        211.79,
+        "PERF-8",
+        0.11452338099479675
+      ],
+      [
+        88.89,
+        "PERF-9",
+        0.11452338099479675
+      ]
+    ]
+  },
+  "submit": {
+    "count": 10,
+    "errors": 0,
+    "seconds": 3.4056676,
+    "rps": 2.9362818614476645,
+    "p95_ms": 3401.78,
+    "rows": [
+      [
+        3354.9,
+        "IQ-441082135F9D49",
+        null
+      ],
+      [
+        3216.47,
+        "IQ-30F415248F584F",
+        null
+      ],
+      [
+        3336.32,
+        "IQ-633504DEBDB64E",
+        null
+      ],
+      [
+        3160.17,
+        "IQ-FAB7AFE44F1247",
+        null
+      ],
+      [
+        3187.27,
+        "IQ-94CA39342EAE43",
+        null
+      ],
+      [
+        3275.33,
+        "IQ-D2C14AFED9E14B",
+        null
+      ],
+      [
+        3316.71,
+        "IQ-C622D105CFA740",
+        null
+      ],
+      [
+        3198.85,
+        "IQ-B144E78E8DE641",
+        null
+      ],
+      [
+        3366.13,
+        "IQ-66DCE1736A5F41",
+        null
+      ],
+      [
+        3401.78,
+        "IQ-0A549BFE39144C",
+        null
+      ]
+    ]
+  },
+  "samples": [
+    [
+      3.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4562,
+        "total": 8188,
+        "util": 13
+      }
+    ],
+    [
+      4.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4562,
+        "total": 8188,
+        "util": 5
+      }
+    ],
+    [
+      6.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4544,
+        "total": 8188,
+        "util": 3
+      }
+    ],
+    [
+      7.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4627,
+        "total": 8188,
+        "util": 7
+      }
+    ],
+    [
+      8.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7680,
+        "total": 8188,
+        "util": 20
+      }
+    ],
+    [
+      9.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7795,
+        "total": 8188,
+        "util": 46
+      }
+    ],
+    [
+      11.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7810,
+        "total": 8188,
+        "util": 51
+      }
+    ],
+    [
+      12.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7814,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      13.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7795,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      15.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7795,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      16.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7796,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      17.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7796,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      19.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7796,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      20.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7796,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      21.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7804,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      22.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7805,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      24.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7801,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      25.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7787,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      27.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7787,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      28.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7787,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      29.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7787,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      31.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7795,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      32.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7768,
+        "total": 8188,
+        "util": 93
+      }
+    ],
+    [
+      33.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7768,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      35.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7749,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      36.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7750,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      37.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7770,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      39.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7788,
+        "total": 8188,
+        "util": 93
+      }
+    ],
+    [
+      40.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7769,
+        "total": 8188,
+        "util": 92
+      }
+    ],
+    [
+      41.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7771,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      43.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7771,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      44.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7821,
+        "total": 8188,
+        "util": 93
+      }
+    ],
+    [
+      46.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7809,
+        "total": 8188,
+        "util": 92
+      }
+    ],
+    [
+      47.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4890,
+        "total": 8188,
+        "util": 81
+      }
+    ],
+    [
+      48.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4117,
+        "total": 8188,
+        "util": 4
+      }
+    ],
+    [
+      49.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4117,
+        "total": 8188,
+        "util": 8
+      }
+    ],
+    [
+      51.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4117,
+        "total": 8188,
+        "util": 12
+      }
+    ],
+    [
+      52.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4200,
+        "total": 8188,
+        "util": 14
+      }
+    ],
+    [
+      53.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 6814,
+        "total": 8188,
+        "util": 26
+      }
+    ],
+    [
+      54.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7273,
+        "total": 8188,
+        "util": 88
+      }
+    ],
+    [
+      56.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7275,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      57.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4122,
+        "total": 8188,
+        "util": 4
+      }
+    ],
+    [
+      58.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4131,
+        "total": 8188,
+        "util": 4
+      }
+    ],
+    [
+      60.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4481,
+        "total": 8188,
+        "util": 32
+      }
+    ],
+    [
+      61.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4481,
+        "total": 8188,
+        "util": 37
+      }
+    ],
+    [
+      62.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 4564,
+        "total": 8188,
+        "util": 38
+      }
+    ],
+    [
+      63.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7433,
+        "total": 8188,
+        "util": 29
+      }
+    ],
+    [
+      65.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7466,
+        "total": 8188,
+        "util": 69
+      }
+    ],
+    [
+      66.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7510,
+        "total": 8188,
+        "util": 75
+      }
+    ],
+    [
+      67.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7510,
+        "total": 8188,
+        "util": 96
+      }
+    ],
+    [
+      69.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7510,
+        "total": 8188,
+        "util": 86
+      }
+    ],
+    [
+      70.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7514,
+        "total": 8188,
+        "util": 94
+      }
+    ],
+    [
+      71.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7514,
+        "total": 8188,
+        "util": 96
+      }
+    ],
+    [
+      73.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7533,
+        "total": 8188,
+        "util": 94
+      }
+    ],
+    [
+      74.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7533,
+        "total": 8188,
+        "util": 96
+      }
+    ],
+    [
+      75.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7514,
+        "total": 8188,
+        "util": 97
+      }
+    ],
+    [
+      77.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7514,
+        "total": 8188,
+        "util": 96
+      }
+    ],
+    [
+      78.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7534,
+        "total": 8188,
+        "util": 97
+      }
+    ],
+    [
+      79.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7515,
+        "total": 8188,
+        "util": 97
+      }
+    ],
+    [
+      80.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7515,
+        "total": 8188,
+        "util": 97
+      }
+    ],
+    [
+      82.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7515,
+        "total": 8188,
+        "util": 95
+      }
+    ],
+    [
+      83.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7515,
+        "total": 8188,
+        "util": 95
+      }
+    ],
+    [
+      84.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7520,
+        "total": 8188,
+        "util": 96
+      }
+    ],
+    [
+      86.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7532,
+        "total": 8188,
+        "util": 95
+      }
+    ],
+    [
+      87.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 3882,
+        "total": 8188,
+        "util": 92
+      }
+    ],
+    [
+      88.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 3882,
+        "total": 8188,
+        "util": 35
+      }
+    ],
+    [
+      90.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 3882,
+        "total": 8188,
+        "util": 34
+      }
+    ],
+    [
+      91.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 3523,
+        "total": 8188,
+        "util": 4
+      }
+    ],
+    [
+      92.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 3523,
+        "total": 8188,
+        "util": 7
+      }
+    ],
+    [
+      93.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 6220,
+        "total": 8188,
+        "util": 36
+      }
+    ],
+    [
+      95.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 6670,
+        "total": 8188,
+        "util": 9
+      }
+    ],
+    [
+      96.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 6695,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      97.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 6675,
+        "total": 8188,
+        "util": 92
+      }
+    ],
+    [
+      98.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 99
+      }
+    ],
+    [
+      100.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      101.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      102.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      103.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      105.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      106.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      107.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      109.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      110.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      111.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      113.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      114.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      115.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      116.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 19
+      }
+    ],
+    [
+      118.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 98
+      }
+    ],
+    [
+      119.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      120.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      122.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      123.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7137,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      124.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7165,
+        "total": 8188,
+        "util": 16
+      }
+    ],
+    [
+      126.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7234,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      127.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7230,
+        "total": 8188,
+        "util": 83
+      }
+    ],
+    [
+      129.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7242,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      130.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7141,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      131.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7195,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      133.1,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7253,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      134.4,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7209,
+        "total": 8188,
+        "util": 13
+      }
+    ],
+    [
+      135.7,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7176,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      137.0,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7152,
+        "total": 8188,
+        "util": 91
+      }
+    ],
+    [
+      138.3,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7144,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      139.6,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7144,
+        "total": 8188,
+        "util": 92
+      }
+    ],
+    [
+      140.9,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7144,
+        "total": 8188,
+        "util": 90
+      }
+    ],
+    [
+      142.2,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7144,
+        "total": 8188,
+        "util": 88
+      }
+    ],
+    [
+      143.5,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7144,
+        "total": 8188,
+        "util": 89
+      }
+    ],
+    [
+      144.8,
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "used": 7149,
+        "total": 8188,
+        "util": 90
+      }
+    ]
+  ],
+  "wall": 145.04778629999998,
+  "results": [
+    {
+      "id": "IQ-66DCE1736A5F41",
+      "state": "已完成",
+      "elapsed": 5.977,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 26.8,
+          "time": "2026-12-28T02:42:18.980463+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 16.0,
+          "time": "2026-12-28T02:42:18.980463+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:42:18.991368+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 5876.5,
+          "time": "2026-12-28T02:42:24.880003+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-D2C14AFED9E14B",
+      "state": "已完成",
+      "elapsed": 29.592,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 135.3,
+          "time": "2026-12-28T02:41:40.150199+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 14.9,
+          "time": "2026-12-28T02:41:40.150199+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:41:40.159447+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 29389.3,
+          "time": "2026-12-28T02:42:09.559255+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-0A549BFE39144C",
+      "state": "已完成",
+      "elapsed": 6.041,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 31.3,
+          "time": "2026-12-28T02:42:20.962243+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 14.4,
+          "time": "2026-12-28T02:42:20.962243+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:42:20.976334+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 5940.6,
+          "time": "2026-12-28T02:42:26.928386+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-633504DEBDB64E",
+      "state": "已完成",
+      "elapsed": 21.723,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 20.3,
+          "time": "2026-12-28T02:41:59.239202+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 16.8,
+          "time": "2026-12-28T02:41:59.239202+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:41:59.249815+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 21619.6,
+          "time": "2026-12-28T02:42:20.881332+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-B144E78E8DE641",
+      "state": "已完成",
+      "elapsed": 104.637,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 9.0,
+          "time": "2026-12-28T02:40:05.451102+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 9.4,
+          "time": "2026-12-28T02:40:05.451102+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:40:05.472501+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 104475.0,
+          "time": "2026-12-28T02:41:50.027387+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-30F415248F584F",
+      "state": "已完成",
+      "elapsed": 59.547,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 16.7,
+          "time": "2026-12-28T02:40:59.674318+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 15.3,
+          "time": "2026-12-28T02:40:59.674318+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:40:59.684616+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 59456.2,
+          "time": "2026-12-28T02:41:59.150930+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-94CA39342EAE43",
+      "state": "已完成",
+      "elapsed": 94.583,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 7.9,
+          "time": "2026-12-28T02:40:05.478750+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 10.6,
+          "time": "2026-12-28T02:40:05.478750+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:40:05.508206+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 94427.0,
+          "time": "2026-12-28T02:41:39.961526+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-441082135F9D49",
+      "state": "已完成",
+      "elapsed": 13.312,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 20.2,
+          "time": "2026-12-28T02:42:09.643795+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 16.8,
+          "time": "2026-12-28T02:42:09.643795+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:42:09.653958+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 13212.0,
+          "time": "2026-12-28T02:42:22.877790+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-C622D105CFA740",
+      "state": "已完成",
+      "elapsed": 28.861,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 20.5,
+          "time": "2026-12-28T02:41:50.115545+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 16.8,
+          "time": "2026-12-28T02:41:50.115545+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.1,
+          "time": "2026-12-28T02:41:50.126781+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 28760.1,
+          "time": "2026-12-28T02:42:18.898587+00:00"
+        }
+      ]
+    },
+    {
+      "id": "IQ-FAB7AFE44F1247",
+      "state": "已完成",
+      "elapsed": 54.253,
+      "trace": [
+        {
+          "node": "visual",
+          "ms": 8.3,
+          "time": "2026-12-28T02:40:05.417985+00:00"
+        },
+        {
+          "node": "audio",
+          "ms": 7.7,
+          "time": "2026-12-28T02:40:05.417985+00:00"
+        },
+        {
+          "node": "fusion",
+          "ms": 0.0,
+          "time": "2026-12-28T02:40:05.488190+00:00"
+        },
+        {
+          "node": "agent",
+          "ms": 54083.6,
+          "time": "2026-12-28T02:40:59.603462+00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -24,7 +24,7 @@
       <button class="active">检测工作台</button><button>产品档案</button
       ><button>运行监控</button>
     </nav>
-    <span id="live">正在连接</span><button id="exit">退出</button>
+    <span id="live">正在连接</span><button type="button" id="who" hidden></button><button id="exit">退出</button>
   </header>
   <main hidden>
     <section id="desk">
@@ -75,7 +75,7 @@
     <form id="auth">
       <small>工单 04　/　质量控制中心</small>
       <h2>登录检测工作台</h2>
-      <label>账号<input name="account" value="inspector" required /></label
+      <label>账号<select name="account" required><option value="inspector">质检员 · inspector</option><option value="reviewer">审核员 · reviewer</option><option value="admin">管理员 · admin</option></select></label
       ><label id="secret">口令<input type="password" name="secret" /></label>
       <p id="tip"></p>
       <button class="primary">进入系统 →</button>

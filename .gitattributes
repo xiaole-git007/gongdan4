@@ -1,0 +1,12 @@
+deploy/* text eol=lf
+models/*.json text eol=lf
+models/*.sha256 text eol=lf
+models/SHA256SUMS text eol=lf
+*.cmd text eol=crlf
+*.pt binary
+*.pth binary
+*.npy binary
+*.npz binary
+*.onnx binary
+*.wav binary
+*.jpg binary

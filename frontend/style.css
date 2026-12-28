@@ -532,3 +532,8 @@ article,
     grid-column: 2;
   }
 }
+
+body[data-role="reviewer"] :is(.add,.new,[data-code],#retry,#monitorNew,#recordCase),
+body[data-role="inspector"] :is(#fill,#bcReviewForm) {display:none!important}
+#who:disabled {cursor:default;opacity:1}
+#auth select {width:100%;padding:10px;background:white;border:1px solid #ccd8e2;border-radius:8px;color:#183955}

@@ -1,0 +1,25 @@
+[
+  {
+    "ready": true
+  },
+  {
+    "service": "visual-service",
+    "device": "cuda",
+    "ready": true
+  },
+  {
+    "service": "audio-service",
+    "device": "cpu",
+    "ready": true
+  },
+  {
+    "service": "fusion-service",
+    "device": "cpu",
+    "ready": true
+  },
+  {
+    "service": "diagnosis-agent",
+    "device": "cpu",
+    "ready": true
+  }
+]

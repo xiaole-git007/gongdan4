@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-28T02:42:27.343244+00:00",
+  "n": 10,
+  "completed": 10,
+  "errors": 0,
+  "p95_ms": {
+    "visual": 820.93,
+    "audio": 211.79,
+    "submit": 3401.78
+  },
+  "agent_p95_ms": 104475.0,
+  "wall_s": 145.048,
+  "gpu_peak_mib": 7821,
+  "gpu_peak_util": 99,
+  "environment": "local process + SQLite, not Docker"
+}

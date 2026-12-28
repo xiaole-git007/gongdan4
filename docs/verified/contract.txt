@@ -1,0 +1,68 @@
+Traceback (most recent call last):
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_backends\sync.py", line 215, in connect_tcp
+    sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
+  File "D:\jieshiqi\envs\yolo\lib\contextlib.py", line 137, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Temp\tmprgkz3zmu\backend\pipeline.py", line 80, in call
+    res = client.post(urls[role] + "/infer", json=payload, timeout=185)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "D:\jieshiqi\envs\yolo\lib\contextlib.py", line 137, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Temp\tmprgkz3zmu\backend\pipeline.py", line 137, in process
+    audio = a.result()
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\_base.py", line 446, in result
+    return self.__get_result()
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\_base.py", line 391, in __get_result
+    raise self._exception
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "%USERPROFILE%\AppData\Local\Temp\tmprgkz3zmu\backend\pipeline.py", line 87, in call
+    raise RuntimeError(role + " 调用失败 · " + type(ex).__name__) from ex
+RuntimeError: audio-service 调用失败 · ConnectError
+PASS permission and login
+PASS product, duplicate, image and audio validation
+PASS DEP-08 audio-service 调用失败 · ConnectError
+PASS DEP-03..06 retry IQ-530D0E9628B540 5 83.67724609375 轮廓不规则
+PASS revision conflict, report and review
+PASS administrator / inspector / reviewer {'roles': ['admin', 'inspector', 'reviewer'], 'products': 1, 'tasks': 1, 'reviews': 1}
